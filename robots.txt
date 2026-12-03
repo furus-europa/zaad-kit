@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://furus-europa.github.io/zaad-kit/sitemap.xml
