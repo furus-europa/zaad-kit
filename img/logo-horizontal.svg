@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120" role="img" aria-label="Zaad Kit">
+  <rect width="120" height="120" rx="26" fill="#0F4C5C"/>
+  <path d="M34 38 H86 L34 82 H86" fill="none" stroke="#F4F1EA" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="92" cy="36" r="8" fill="#E9A23B"/>
+  <text x="146" y="62" font-family="'Noto Sans','DejaVu Sans',sans-serif" font-weight="700" font-size="52" fill="#0F4C5C">Zaad Kit</text>
+  <text x="148" y="100" font-family="'Noto Kufi Arabic','Noto Sans Arabic',sans-serif" font-weight="600" font-size="30" fill="#E9A23B">زاد</text>
+</svg>
